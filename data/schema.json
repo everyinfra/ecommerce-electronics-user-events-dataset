@@ -1,0 +1,50 @@
+{
+  "repo": "ecommerce-electronics-user-events-dataset",
+  "release": "v2026.12",
+  "files": [
+    {
+      "file": "events.parquet",
+      "rows": 885129,
+      "bytes": 17705642,
+      "columns": [
+        {
+          "column": "event_time",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "event_type",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "product_id",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "category_id",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "category_code",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "brand",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "price",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "user_id",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "user_session",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 1000
+    }
+  ]
+}
